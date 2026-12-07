@@ -16,14 +16,14 @@ The app runs in demo mode when the backend is offline.
 ```
 project/
 │
-├── frontend/                   # React + TypeScript UI
-│   ├── index.html              # ✅ SELF-CONTAINED APP (open directly)
+├── frontend/                  
+│   ├── index.html              
 │   ├── src/
-│   │   ├── App.tsx             # Root with React Router
-│   │   ├── index.tsx           # Entry point
-│   │   ├── index.css           # Tailwind + global styles
+│   │   ├── App.tsx             
+│   │   ├── index.tsx           
+│   │   ├── index.css           
 │   │   ├── context/
-│   │   │   └── AuthContext.tsx # User auth state
+│   │   │   └── AuthContext.tsx 
 │   │   ├── pages/
 │   │   │   ├── LoginPage.tsx
 │   │   │   ├── SignupPage.tsx
@@ -203,5 +203,7 @@ Signup → Login → Profile Setup (Name, Dept, College)
 - SQLite database is auto-created on first backend run at `database/skillgap.db`.
 - Passwords are hashed with SHA-256 (no external auth libraries required).
 
-
+## Contributors
+- Vegiraju Mahaveer Varma
+- Sanikommu Jaswanth Reddy
 *Built with ❤️ using React, Flask, and scikit-learn*
